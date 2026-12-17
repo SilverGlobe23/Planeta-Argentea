@@ -1,1 +1,8 @@
-[]
+[
+  {
+    "tipo": "livre",
+    "alvo": "ilha",
+    "intensidade": 6.0,
+    "descricao": "Não tem líder, mas sim uma reunião popular onde grupos decidem e dividem suas tarefas, comida e trabalho"
+  }
+]
