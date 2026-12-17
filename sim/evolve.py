@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Motor de simulação do planeta Argêntea.
+"""Motor de simulação do planeta Argênia.
 
 Um ciclo representa um período de anos (mais longo na pré-história e mais
 curto conforme a civilização fica complexa). Os habitantes decidem por
@@ -167,7 +167,7 @@ def person(nome, papel, traco, idade):
 
 
 INITIAL_STATE = {
-    "planeta": "Argêntea",
+    "planeta": "Argênia",
     "descricao": "Um planeta fictício vivo: os habitantes se desenvolvem "
                  "sozinhos e o Capitão pode alterar o que quiser.",
     "ano": -12000,
@@ -422,12 +422,16 @@ def apply_intervention(state: dict, intervention: dict,
             g["felicidade"] += k * 1.2
             g["tracos"]["agressividade"] = clamp(
                 g["tracos"]["agressividade"] - k)
-        else:  # intervenção livre: o Capitão manda, o mundo sente
-            positivo = intervention.get("efeito") == "positivo"
-            sinal = 1 if positivo else -1
-            g["comida"] += sinal * k * 2.0
-            g["felicidade"] += sinal * k * 1.5
-            g["coesao"] += sinal * k * 0.8
+        else:  # intervenção livre: muda a condição, o povo reage livremente
+            # Ninguém escolhe se o efeito é positivo ou negativo. O rumo
+            # emerge dos traços, da coesão e das escolhas de cada povo.
+            tracos = g["tracos"]
+            choque = k * rng.uniform(0.6, 1.4)
+            g["comida"] += (tracos["adaptabilidade"] / 100 - 0.5) * choque * 2.4
+            g["felicidade"] += (g["coesao"] - 60) / 100 * choque * 1.6
+            g["coesao"] += (tracos["cooperacao"] / 100 - 0.55) * choque * 1.8
+            g["conhecimento"] += tracos["curiosidade"] / 100 * choque * 0.9
+            g["desigualdade"] += (tracos["agressividade"] - 50) / 100 * choque
         for campo in ("comida", "estoque_comida", "saude", "felicidade",
                       "coesao", "riqueza", "desigualdade", "conhecimento"):
             g[campo] = clamp(g[campo])
@@ -761,7 +765,7 @@ def simulate_cycle(state: dict, interventions: list[dict]) -> list[str]:
     state["ultimos_eventos"] = events[-14:]
     importantes = [e for e in events if e[:1] in "⚡💡🌍👑🕯️"]
     state["manchete"] = (importantes[-1].split(". ")[0] if importantes
-                         else f"A vida segue em Argêntea, ano "
+                         else f"A vida segue em Argênia, ano "
                               f"{fmt_year(state['ano'])}")
     return events
 
@@ -783,7 +787,7 @@ def render_map(state: dict) -> str:
             f'<text x="{g["x"]}" y="{g["y"] + raio + 20:.0f}" '
             f'text-anchor="middle" font-size="14" fill="#33566b">'
             f'{fmt_num(g["populacao"])} habitantes</text>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="Mapa de Argêntea">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 620" role="img" aria-label="Mapa de Argênia">
   <defs>
     <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#bfe3f2"/>
@@ -794,7 +798,7 @@ def render_map(state: dict) -> str:
   <path d="M90,300 C120,170 300,90 470,120 C620,145 660,250 610,360 C560,470 430,560 300,545 C170,530 65,430 90,300 Z" fill="#e8dcc0" stroke="#c9b98f" stroke-width="3"/>
   <path d="M640,180 C720,110 880,130 915,240 C945,335 870,455 760,460 C665,465 590,390 600,300 C606,245 615,210 640,180 Z" fill="#e3d3ae" stroke="#c9b98f" stroke-width="3"/>
   <path d="M760,500 C800,465 885,470 905,515 C920,552 870,588 812,582 C762,577 730,535 760,500 Z" fill="#e8dcc0" stroke="#c9b98f" stroke-width="3"/>
-  <text x="500" y="52" text-anchor="middle" font-size="34" font-weight="bold" fill="#173042">Argêntea — {fmt_year(state["ano"])}</text>
+  <text x="500" y="52" text-anchor="middle" font-size="34" font-weight="bold" fill="#173042">Argênia — {fmt_year(state["ano"])}</text>
   <text x="500" y="82" text-anchor="middle" font-size="17" fill="#33566b">{era_for_year(state["ano"])} · ciclo {state["ciclo"]}</text>
   {''.join(markers)}
 </svg>
@@ -831,12 +835,12 @@ def render_readme(state: dict) -> str:
             f"- **Cultura:** {', '.join(g['cultura'])}\n"
             f"- **Pessoas em destaque:** {pessoas}\n")
     eventos = "\n".join(f"- {e}" for e in state["ultimos_eventos"])
-    return f"""# 🪐 Argêntea — um planeta vivo
+    return f"""# 🪐 Argênia — um planeta vivo
 
 > Os habitantes se desenvolvem sozinhos. O Capitão pode alterar o que
 > quiser. Eles que se virem.
 
-![Mapa de Argêntea](assets/mapa.svg)
+![Mapa de Argênia](assets/mapa.svg)
 
 ## 📰 Jornal do planeta — {fmt_year(state['ano'])} ({era_for_year(state['ano'])})
 
@@ -870,7 +874,7 @@ A história completa fica em [`history/log.md`](history/log.md).
 def append_history(state: dict, events: list[str]) -> None:
     HISTORY_PATH.parent.mkdir(parents=True, exist_ok=True)
     if not HISTORY_PATH.exists():
-        HISTORY_PATH.write_text("# 📜 História de Argêntea\n",
+        HISTORY_PATH.write_text("# 📜 História de Argênia\n",
                                encoding="utf-8")
     bloco = [f"\n## {fmt_year(state['ano'])} — {era_for_year(state['ano'])} "
              f"(ciclo {state['ciclo']})\n"]
@@ -902,7 +906,7 @@ def main() -> None:
     state = load_json(STATE_PATH, INITIAL_STATE)
     if args.render_only:
         render_all(state)
-        print(f"Argêntea renderizada: {fmt_year(state['ano'])}")
+        print(f"Argênia renderizada: {fmt_year(state['ano'])}")
         return
 
     interventions = load_json(INTERVENTIONS_PATH, [])

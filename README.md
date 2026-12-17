@@ -1,9 +1,9 @@
-# 🪐 Argêntea — um planeta vivo
+# 🪐 Argênia — um planeta vivo
 
 > Os habitantes se desenvolvem sozinhos. O Capitão pode alterar o que
 > quiser. Eles que se virem.
 
-![Mapa de Argêntea](assets/mapa.svg)
+![Mapa de Argênia](assets/mapa.svg)
 
 ## 📰 Jornal do planeta — 12.000 a.C. (Era da Pedra)
 

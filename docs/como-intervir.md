@@ -1,4 +1,4 @@
-# ⚡ Como intervir em Argêntea
+# ⚡ Como intervir em Argênia
 
 O Capitão tem **controle total** sobre as condições do mundo. Os habitantes
 continuam se desenvolvendo sozinhos entre uma intervenção e outra — eles
@@ -41,11 +41,16 @@ início do próximo ciclo diário, e o resultado aparece no jornal do
   `descoberta_recurso`, `migracao_forcada`, `tecnologia`,
   `sistema_economico` (com `valor`: `mercado_livre`, `planificada`,
   `cooperativa`, `feudal` ou `escambo`), `governo` (com `valor`),
-  `guerra`, `paz` e `livre` (com `efeito`: `positivo` ou `negativo`).
+  `guerra`, `paz` e `livre`.
+
+Nenhuma intervenção pede para escolher se o efeito é positivo ou
+negativo. O Capitão muda a condição e cada povo reage livremente,
+conforme seus traços, sua coesão e suas escolhas. O resultado pode
+surpreender para qualquer lado.
 
 ## O ritmo do tempo
 
 Um ciclo roda por dia. Na pré-história cada ciclo avança séculos; conforme
 as civilizações ficam complexas, o passo diminui até poucos anos por ciclo.
-Para acelerar manualmente, use a aba **Actions → Evoluir Argêntea →
+Para acelerar manualmente, use a aba **Actions → Evoluir Argênia →
 Run workflow** e escolha quantos ciclos avançar.
