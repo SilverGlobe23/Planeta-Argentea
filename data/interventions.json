@@ -4,5 +4,11 @@
     "alvo": "ilha",
     "intensidade": 6.0,
     "descricao": "Não tem líder, mas sim uma reunião popular onde grupos decidem e dividem suas tarefas, comida e trabalho"
+  },
+  {
+    "tipo": "livre",
+    "alvo": "montanha",
+    "intensidade": 8.0,
+    "descricao": "Dificuldade de caça"
   }
 ]
