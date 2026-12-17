@@ -1,0 +1,46 @@
+name: Evoluir Argênia
+
+on:
+  schedule:
+    # Todo dia às 12:00 UTC (09:00 no horário de Brasília)
+    - cron: "0 12 * * *"
+  workflow_dispatch:
+    inputs:
+      cycles:
+        description: "Quantos ciclos avançar"
+        required: false
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: evoluir-argentea
+  cancel-in-progress: false
+
+jobs:
+  evoluir:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar o planeta
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Rodar a simulação
+        run: python3 sim/evolve.py --cycles "${{ inputs.cycles || '1' }}"
+
+      - name: Registrar o novo capítulo da história
+        run: |
+          git config user.name "Argênia"
+          git config user.email "argentea@users.noreply.github.com"
+          git add README.md assets/mapa.svg data/state.json data/interventions.json history/log.md
+          if git diff --cached --quiet; then
+            echo "Nada mudou neste ciclo."
+          else
+            git commit -m "🪐 Argênia evoluiu mais um ciclo"
+            git push
+          fi
