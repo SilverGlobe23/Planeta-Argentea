@@ -1,0 +1,426 @@
+{
+  "planeta": "Argêntea",
+  "descricao": "Um planeta fictício vivo: os habitantes se desenvolvem sozinhos e o Capitão pode alterar o que quiser.",
+  "ano": -12000,
+  "ciclo": 0,
+  "semente": 230717,
+  "contatos": [],
+  "intervencoes_aplicadas": [],
+  "ultimos_eventos": [
+    "Seis povos despertam na era da pedra, separados por rios, florestas, montanhas e mar. Nenhum deles sabe que os outros existem."
+  ],
+  "manchete": "Seis povos despertam na era da pedra",
+  "grupos": [
+    {
+      "id": "rio",
+      "nome": "Povo do Rio",
+      "bioma": "rio",
+      "regiao": "margens do grande rio",
+      "x": 390,
+      "y": 300,
+      "cor": "#2e86ab",
+      "populacao": 140,
+      "capacidade_base": 900,
+      "comida": 62.0,
+      "estoque_comida": 40.0,
+      "saude": 66.0,
+      "felicidade": 64.0,
+      "coesao": 70.0,
+      "riqueza": 8.0,
+      "desigualdade": 18.0,
+      "conhecimento": 10.0,
+      "clima": {
+        "temperatura": 0.0,
+        "chuva": 0.0
+      },
+      "tracos": {
+        "cooperacao": 78,
+        "agressividade": 32,
+        "curiosidade": 62,
+        "adaptabilidade": 70
+      },
+      "recursos": [
+        "água",
+        "peixes",
+        "terra fértil",
+        "argila"
+      ],
+      "cultura": [
+        "partilha da pesca",
+        "respeito aos anciãos"
+      ],
+      "tecnologias": [
+        "linguagem",
+        "fogo",
+        "ferramentas_pedra"
+      ],
+      "personagens": [
+        {
+          "nome": "Ara",
+          "papel": "líder",
+          "traco": "justa e paciente",
+          "idade": 41
+        },
+        {
+          "nome": "Temu",
+          "papel": "pescador",
+          "traco": "observador",
+          "idade": 27
+        },
+        {
+          "nome": "Ila",
+          "papel": "curandeira",
+          "traco": "curiosa",
+          "idade": 35
+        }
+      ],
+      "estagio": "bando",
+      "pais": null,
+      "governo": "chefia do bando",
+      "sistema_economico": "escambo",
+      "extinto": false
+    },
+    {
+      "id": "costa",
+      "nome": "Povo da Costa",
+      "bioma": "costa",
+      "regiao": "litoral ocidental",
+      "x": 205,
+      "y": 375,
+      "cor": "#f2b134",
+      "populacao": 120,
+      "capacidade_base": 750,
+      "comida": 62.0,
+      "estoque_comida": 40.0,
+      "saude": 66.0,
+      "felicidade": 64.0,
+      "coesao": 70.0,
+      "riqueza": 8.0,
+      "desigualdade": 18.0,
+      "conhecimento": 10.0,
+      "clima": {
+        "temperatura": 0.0,
+        "chuva": 0.0
+      },
+      "tracos": {
+        "cooperacao": 64,
+        "agressividade": 45,
+        "curiosidade": 82,
+        "adaptabilidade": 78
+      },
+      "recursos": [
+        "peixes",
+        "sal",
+        "conchas",
+        "madeira"
+      ],
+      "cultura": [
+        "coragem no mar",
+        "hospitalidade com viajantes"
+      ],
+      "tecnologias": [
+        "linguagem",
+        "fogo",
+        "ferramentas_pedra"
+      ],
+      "personagens": [
+        {
+          "nome": "Mare",
+          "papel": "líder",
+          "traco": "ousada",
+          "idade": 33
+        },
+        {
+          "nome": "Kano",
+          "papel": "construtor de jangadas",
+          "traco": "inventivo",
+          "idade": 29
+        },
+        {
+          "nome": "Sela",
+          "papel": "mergulhadora",
+          "traco": "destemida",
+          "idade": 24
+        }
+      ],
+      "estagio": "bando",
+      "pais": null,
+      "governo": "chefia do bando",
+      "sistema_economico": "escambo",
+      "extinto": false
+    },
+    {
+      "id": "floresta",
+      "nome": "Povo da Floresta",
+      "bioma": "floresta",
+      "regiao": "floresta profunda",
+      "x": 535,
+      "y": 185,
+      "cor": "#3a7d44",
+      "populacao": 110,
+      "capacidade_base": 700,
+      "comida": 62.0,
+      "estoque_comida": 40.0,
+      "saude": 66.0,
+      "felicidade": 64.0,
+      "coesao": 70.0,
+      "riqueza": 8.0,
+      "desigualdade": 18.0,
+      "conhecimento": 10.0,
+      "clima": {
+        "temperatura": 0.0,
+        "chuva": 0.0
+      },
+      "tracos": {
+        "cooperacao": 70,
+        "agressividade": 38,
+        "curiosidade": 58,
+        "adaptabilidade": 64
+      },
+      "recursos": [
+        "caça",
+        "ervas medicinais",
+        "madeira",
+        "frutas"
+      ],
+      "cultura": [
+        "silêncio na mata",
+        "memória das plantas"
+      ],
+      "tecnologias": [
+        "linguagem",
+        "fogo",
+        "ferramentas_pedra"
+      ],
+      "personagens": [
+        {
+          "nome": "Yara",
+          "papel": "líder",
+          "traco": "cautelosa",
+          "idade": 44
+        },
+        {
+          "nome": "Kuxi",
+          "papel": "caçador",
+          "traco": "silencioso",
+          "idade": 26
+        },
+        {
+          "nome": "Mena",
+          "papel": "conhecedora de ervas",
+          "traco": "sábia",
+          "idade": 52
+        }
+      ],
+      "estagio": "bando",
+      "pais": null,
+      "governo": "chefia do bando",
+      "sistema_economico": "escambo",
+      "extinto": false
+    },
+    {
+      "id": "montanha",
+      "nome": "Povo da Montanha",
+      "bioma": "montanha",
+      "regiao": "cordilheira oriental",
+      "x": 725,
+      "y": 255,
+      "cor": "#8d6e63",
+      "populacao": 95,
+      "capacidade_base": 550,
+      "comida": 62.0,
+      "estoque_comida": 40.0,
+      "saude": 66.0,
+      "felicidade": 64.0,
+      "coesao": 70.0,
+      "riqueza": 8.0,
+      "desigualdade": 18.0,
+      "conhecimento": 10.0,
+      "clima": {
+        "temperatura": 0.0,
+        "chuva": 0.0
+      },
+      "tracos": {
+        "cooperacao": 58,
+        "agressividade": 62,
+        "curiosidade": 50,
+        "adaptabilidade": 72
+      },
+      "recursos": [
+        "pedra dura",
+        "minérios escondidos",
+        "cabras selvagens"
+      ],
+      "cultura": [
+        "honra dos clãs",
+        "resistência ao frio"
+      ],
+      "tecnologias": [
+        "linguagem",
+        "fogo",
+        "ferramentas_pedra"
+      ],
+      "personagens": [
+        {
+          "nome": "Karok",
+          "papel": "líder",
+          "traco": "teimoso e leal",
+          "idade": 39
+        },
+        {
+          "nome": "Duna",
+          "papel": "talhadora de pedra",
+          "traco": "perfeccionista",
+          "idade": 31
+        },
+        {
+          "nome": "Bram",
+          "papel": "pastor",
+          "traco": "protetor",
+          "idade": 28
+        }
+      ],
+      "estagio": "bando",
+      "pais": null,
+      "governo": "chefia do bando",
+      "sistema_economico": "escambo",
+      "extinto": false
+    },
+    {
+      "id": "planicie",
+      "nome": "Povo da Planície",
+      "bioma": "planicie",
+      "regiao": "planícies do sul",
+      "x": 465,
+      "y": 465,
+      "cor": "#c1666b",
+      "populacao": 150,
+      "capacidade_base": 850,
+      "comida": 62.0,
+      "estoque_comida": 40.0,
+      "saude": 66.0,
+      "felicidade": 64.0,
+      "coesao": 70.0,
+      "riqueza": 8.0,
+      "desigualdade": 18.0,
+      "conhecimento": 10.0,
+      "clima": {
+        "temperatura": 0.0,
+        "chuva": 0.0
+      },
+      "tracos": {
+        "cooperacao": 55,
+        "agressividade": 68,
+        "curiosidade": 66,
+        "adaptabilidade": 80
+      },
+      "recursos": [
+        "caça grande",
+        "pastagens",
+        "animais selvagens"
+      ],
+      "cultura": [
+        "liberdade de movimento",
+        "provas de coragem"
+      ],
+      "tecnologias": [
+        "linguagem",
+        "fogo",
+        "ferramentas_pedra"
+      ],
+      "personagens": [
+        {
+          "nome": "Saran",
+          "papel": "líder",
+          "traco": "carismático",
+          "idade": 36
+        },
+        {
+          "nome": "Toma",
+          "papel": "caçadora",
+          "traco": "rápida e orgulhosa",
+          "idade": 25
+        },
+        {
+          "nome": "Nura",
+          "papel": "rastreadora",
+          "traco": "paciente",
+          "idade": 30
+        }
+      ],
+      "estagio": "bando",
+      "pais": null,
+      "governo": "chefia do bando",
+      "sistema_economico": "escambo",
+      "extinto": false
+    },
+    {
+      "id": "ilha",
+      "nome": "Povo da Ilha",
+      "bioma": "ilha",
+      "regiao": "ilha solitária do sudeste",
+      "x": 825,
+      "y": 495,
+      "cor": "#7b5ea7",
+      "populacao": 80,
+      "capacidade_base": 450,
+      "comida": 62.0,
+      "estoque_comida": 40.0,
+      "saude": 66.0,
+      "felicidade": 64.0,
+      "coesao": 70.0,
+      "riqueza": 8.0,
+      "desigualdade": 18.0,
+      "conhecimento": 10.0,
+      "clima": {
+        "temperatura": 0.0,
+        "chuva": 0.0
+      },
+      "tracos": {
+        "cooperacao": 82,
+        "agressividade": 25,
+        "curiosidade": 74,
+        "adaptabilidade": 60
+      },
+      "recursos": [
+        "peixes",
+        "frutas",
+        "pedra vulcânica"
+      ],
+      "cultura": [
+        "união da aldeia",
+        "histórias das estrelas"
+      ],
+      "tecnologias": [
+        "linguagem",
+        "fogo",
+        "ferramentas_pedra"
+      ],
+      "personagens": [
+        {
+          "nome": "Mona",
+          "papel": "líder",
+          "traco": "serena",
+          "idade": 47
+        },
+        {
+          "nome": "Aki",
+          "papel": "pescador",
+          "traco": "sonhador",
+          "idade": 23
+        },
+        {
+          "nome": "Hina",
+          "papel": "contadora de histórias",
+          "traco": "imaginativa",
+          "idade": 38
+        }
+      ],
+      "estagio": "bando",
+      "pais": null,
+      "governo": "chefia do bando",
+      "sistema_economico": "escambo",
+      "extinto": false
+    }
+  ]
+}
