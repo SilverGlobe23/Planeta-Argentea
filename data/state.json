@@ -1,15 +1,39 @@
 {
   "planeta": "Argênia",
   "descricao": "Um planeta fictício vivo: os habitantes se desenvolvem sozinhos e o Capitão pode alterar o que quiser.",
-  "ano": -12000,
-  "ciclo": 0,
+  "ano": -11600,
+  "ciclo": 1,
   "semente": 230717,
   "contatos": [],
-  "intervencoes_aplicadas": [],
-  "ultimos_eventos": [
-    "Seis povos despertam na era da pedra, separados por rios, florestas, montanhas e mar. Nenhum deles sabe que os outros existem."
+  "intervencoes_aplicadas": [
+    {
+      "ciclo": 1,
+      "tipo": "livre",
+      "alvo": "ilha",
+      "intensidade": 6.0,
+      "descricao": "Não tem líder, mas sim uma reunião popular onde grupos decidem e dividem suas tarefas, comida e trabalho"
+    },
+    {
+      "ciclo": 1,
+      "tipo": "livre",
+      "alvo": "montanha",
+      "intensidade": 8.0,
+      "descricao": "Dificuldade de caça"
+    }
   ],
-  "manchete": "Seis povos despertam na era da pedra",
+  "ultimos_eventos": [
+    "⚡ Intervenção do Capitão: Não tem líder, mas sim uma reunião popular onde grupos decidem e dividem suas tarefas, comida e trabalho — atingiu Povo da Ilha. Os habitantes terão de se virar.",
+    "⚡ Intervenção do Capitão: Dificuldade de caça — atingiu Povo da Montanha. Os habitantes terão de se virar.",
+    "Temi, do Povo do Rio, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.",
+    "Vire enviou exploradores do Povo da Costa para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.",
+    "Um incêndio varreu parte do território do Povo da Costa. Da cinza, aprenderam sobre o fogo e sobre recomeçar.",
+    "Kuna mandou guardar as reservas do Povo da Floresta para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.",
+    "Torron mandou guardar as reservas do Povo da Montanha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.",
+    "O Povo da Planície celebrou um grande ritual conduzido por Kato. A história comum do povo ficou mais forte.",
+    "Moki enviou exploradores do Povo da Ilha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.",
+    "Uma seca castigou o Povo da Ilha. As reservas foram racionadas e os mais velhos lembraram tempos piores."
+  ],
+  "manchete": "⚡ Intervenção do Capitão: Dificuldade de caça — atingiu Povo da Montanha",
   "grupos": [
     {
       "id": "rio",
@@ -19,19 +43,19 @@
       "x": 390,
       "y": 300,
       "cor": "#2e86ab",
-      "populacao": 140,
+      "populacao": 148.81650676010796,
       "capacidade_base": 900,
-      "comida": 62.0,
-      "estoque_comida": 40.0,
-      "saude": 66.0,
-      "felicidade": 64.0,
-      "coesao": 70.0,
-      "riqueza": 8.0,
-      "desigualdade": 18.0,
-      "conhecimento": 10.0,
+      "comida": 55.720199046643394,
+      "estoque_comida": 36.18004976166085,
+      "saude": 66.2994368075049,
+      "felicidade": 66.10732035558819,
+      "coesao": 72.45637770308963,
+      "riqueza": 8.529824931776863,
+      "desigualdade": 18.26850617457597,
+      "conhecimento": 10.505482031596658,
       "clima": {
-        "temperatura": 0.0,
-        "chuva": 0.0
+        "temperatura": -0.5418285382540114,
+        "chuva": -0.9511399007964627
       },
       "tracos": {
         "cooperacao": 78,
@@ -56,22 +80,22 @@
       ],
       "personagens": [
         {
-          "nome": "Ara",
+          "nome": "Temi",
           "papel": "líder",
-          "traco": "justa e paciente",
-          "idade": 41
+          "traco": "teimosa",
+          "idade": 52
         },
         {
-          "nome": "Temu",
-          "papel": "pescador",
-          "traco": "observador",
-          "idade": 27
+          "nome": "Nami",
+          "papel": "agricultor",
+          "traco": "curioso",
+          "idade": 31
         },
         {
-          "nome": "Ila",
-          "papel": "curandeira",
-          "traco": "curiosa",
-          "idade": 35
+          "nome": "Temi",
+          "papel": "contadora de histórias",
+          "traco": "cauteloso",
+          "idade": 40
         }
       ],
       "estagio": "bando",
@@ -88,19 +112,19 @@
       "x": 205,
       "y": 375,
       "cor": "#f2b134",
-      "populacao": 120,
+      "populacao": 118.77420390254404,
       "capacidade_base": 750,
-      "comida": 62.0,
-      "estoque_comida": 40.0,
-      "saude": 66.0,
-      "felicidade": 64.0,
-      "coesao": 70.0,
-      "riqueza": 8.0,
-      "desigualdade": 18.0,
-      "conhecimento": 10.0,
+      "comida": 48.653933694410654,
+      "estoque_comida": 38.41348342360266,
+      "saude": 64.00633666883056,
+      "felicidade": 62.16744641008947,
+      "coesao": 67.78628223151838,
+      "riqueza": 8.785886488347808,
+      "desigualdade": 17.645779930806214,
+      "conhecimento": 16.198788983000355,
       "clima": {
-        "temperatura": 0.0,
-        "chuva": 0.0
+        "temperatura": -0.5923537130718824,
+        "chuva": 1.3119003263351185
       },
       "tracos": {
         "cooperacao": 64,
@@ -125,22 +149,22 @@
       ],
       "personagens": [
         {
-          "nome": "Mare",
+          "nome": "Vire",
           "papel": "líder",
-          "traco": "ousada",
-          "idade": 33
+          "traco": "paciente",
+          "idade": 45
         },
         {
-          "nome": "Kano",
-          "papel": "construtor de jangadas",
-          "traco": "inventivo",
-          "idade": 29
+          "nome": "Mano",
+          "papel": "caçadora",
+          "traco": "teimosa",
+          "idade": 50
         },
         {
-          "nome": "Sela",
-          "papel": "mergulhadora",
-          "traco": "destemida",
-          "idade": 24
+          "nome": "Seta",
+          "papel": "ferreiro",
+          "traco": "paciente",
+          "idade": 37
         }
       ],
       "estagio": "bando",
@@ -157,19 +181,19 @@
       "x": 535,
       "y": 185,
       "cor": "#3a7d44",
-      "populacao": 110,
+      "populacao": 108.77106065221969,
       "capacidade_base": 700,
-      "comida": 62.0,
-      "estoque_comida": 40.0,
-      "saude": 66.0,
-      "felicidade": 64.0,
-      "coesao": 70.0,
-      "riqueza": 8.0,
-      "desigualdade": 18.0,
-      "conhecimento": 10.0,
+      "comida": 48.83744433240817,
+      "estoque_comida": 46.45936108310204,
+      "saude": 63.47048208039504,
+      "felicidade": 60.23413673914426,
+      "coesao": 70.5740978577509,
+      "riqueza": 8.251496954205795,
+      "desigualdade": 20.18958241517486,
+      "conhecimento": 10.350914297933851,
       "clima": {
-        "temperatura": 0.0,
-        "chuva": 0.0
+        "temperatura": 0.06287385048822935,
+        "chuva": -0.3752874462702729
       },
       "tracos": {
         "cooperacao": 70,
@@ -194,22 +218,22 @@
       ],
       "personagens": [
         {
-          "nome": "Yara",
+          "nome": "Kuna",
           "papel": "líder",
-          "traco": "cautelosa",
+          "traco": "paciente",
           "idade": 44
         },
         {
-          "nome": "Kuxi",
-          "papel": "caçador",
-          "traco": "silencioso",
-          "idade": 26
+          "nome": "Kuna",
+          "papel": "curandeira",
+          "traco": "justo",
+          "idade": 45
         },
         {
-          "nome": "Mena",
-          "papel": "conhecedora de ervas",
-          "traco": "sábia",
-          "idade": 52
+          "nome": "Taku",
+          "papel": "navegadora",
+          "traco": "paciente",
+          "idade": 53
         }
       ],
       "estagio": "bando",
@@ -226,19 +250,19 @@
       "x": 725,
       "y": 255,
       "cor": "#8d6e63",
-      "populacao": 95,
+      "populacao": 102.5078859145714,
       "capacidade_base": 550,
-      "comida": 62.0,
-      "estoque_comida": 40.0,
-      "saude": 66.0,
-      "felicidade": 64.0,
-      "coesao": 70.0,
-      "riqueza": 8.0,
-      "desigualdade": 18.0,
-      "conhecimento": 10.0,
+      "comida": 56.06667141430064,
+      "estoque_comida": 48.26666785357516,
+      "saude": 69.00909783380716,
+      "felicidade": 65.17721168366853,
+      "coesao": 68.97085104278787,
+      "riqueza": 8.022767620416083,
+      "desigualdade": 21.499561120420655,
+      "conhecimento": 14.86728943787267,
       "clima": {
-        "temperatura": 0.0,
-        "chuva": 0.0
+        "temperatura": -0.48999928620480837,
+        "chuva": -0.673963189064014
       },
       "tracos": {
         "cooperacao": 58,
@@ -262,22 +286,22 @@
       ],
       "personagens": [
         {
-          "nome": "Karok",
+          "nome": "Torron",
           "papel": "líder",
-          "traco": "teimoso e leal",
-          "idade": 39
+          "traco": "orgulhoso",
+          "idade": 34
         },
         {
-          "nome": "Duna",
-          "papel": "talhadora de pedra",
-          "traco": "perfeccionista",
-          "idade": 31
+          "nome": "Kadan",
+          "papel": "artesão",
+          "traco": "paciente",
+          "idade": 44
         },
         {
-          "nome": "Bram",
-          "papel": "pastor",
-          "traco": "protetor",
-          "idade": 28
+          "nome": "Bramir",
+          "papel": "rastreador",
+          "traco": "ambiciosa",
+          "idade": 52
         }
       ],
       "estagio": "bando",
@@ -294,19 +318,19 @@
       "x": 465,
       "y": 465,
       "cor": "#c1666b",
-      "populacao": 150,
+      "populacao": 147.85147220463065,
       "capacidade_base": 850,
-      "comida": 62.0,
-      "estoque_comida": 40.0,
-      "saude": 66.0,
-      "felicidade": 64.0,
-      "coesao": 70.0,
-      "riqueza": 8.0,
-      "desigualdade": 18.0,
-      "conhecimento": 10.0,
+      "comida": 48.52564028962159,
+      "estoque_comida": 38.3814100724054,
+      "saude": 63.38559308656967,
+      "felicidade": 65.23448858258006,
+      "coesao": 74.59595512329997,
+      "riqueza": 7.97912785594719,
+      "desigualdade": 17.878562828083233,
+      "conhecimento": 10.23897547193778,
       "clima": {
-        "temperatura": 0.0,
-        "chuva": 0.0
+        "temperatura": -0.0597679136985807,
+        "chuva": -1.024669151918538
       },
       "tracos": {
         "cooperacao": 55,
@@ -330,22 +354,22 @@
       ],
       "personagens": [
         {
-          "nome": "Saran",
+          "nome": "Kato",
           "papel": "líder",
-          "traco": "carismático",
-          "idade": 36
+          "traco": "ambiciosa",
+          "idade": 45
         },
         {
-          "nome": "Toma",
-          "papel": "caçadora",
-          "traco": "rápida e orgulhosa",
-          "idade": 25
+          "nome": "Tami",
+          "papel": "artesão",
+          "traco": "teimosa",
+          "idade": 29
         },
         {
           "nome": "Nura",
-          "papel": "rastreadora",
-          "traco": "paciente",
-          "idade": 30
+          "papel": "ferreiro",
+          "traco": "justo",
+          "idade": 49
         }
       ],
       "estagio": "bando",
@@ -362,19 +386,19 @@
       "x": 825,
       "y": 495,
       "cor": "#7b5ea7",
-      "populacao": 80,
+      "populacao": 80.77933791439818,
       "capacidade_base": 450,
-      "comida": 62.0,
-      "estoque_comida": 40.0,
-      "saude": 66.0,
-      "felicidade": 64.0,
-      "coesao": 70.0,
-      "riqueza": 8.0,
-      "desigualdade": 18.0,
-      "conhecimento": 10.0,
+      "comida": 49.8395489091691,
+      "estoque_comida": 38.70988722729228,
+      "saude": 65.9903528186019,
+      "felicidade": 65.80126857918249,
+      "coesao": 72.47721154284167,
+      "riqueza": 8.18372472624741,
+      "desigualdade": 16.701353101297784,
+      "conhecimento": 19.639743578748757,
       "clima": {
-        "temperatura": 0.0,
-        "chuva": 0.0
+        "temperatura": 0.6340925310093266,
+        "chuva": 0.267476927628187
       },
       "tracos": {
         "cooperacao": 82,
@@ -398,22 +422,22 @@
       ],
       "personagens": [
         {
-          "nome": "Mona",
+          "nome": "Moki",
           "papel": "líder",
-          "traco": "serena",
-          "idade": 47
+          "traco": "justo",
+          "idade": 37
         },
         {
-          "nome": "Aki",
-          "papel": "pescador",
-          "traco": "sonhador",
-          "idade": 23
+          "nome": "Kero",
+          "papel": "explorador",
+          "traco": "justo",
+          "idade": 57
         },
         {
-          "nome": "Hina",
-          "papel": "contadora de histórias",
-          "traco": "imaginativa",
-          "idade": 38
+          "nome": "Mota",
+          "papel": "navegadora",
+          "traco": "impulsiva",
+          "idade": 53
         }
       ],
       "estagio": "bando",
