@@ -17,5 +17,12 @@
     "alvo": "floresta",
     "intensidade": 5.0,
     "descricao": ""
+  },
+  {
+    "tipo": "sistema_economico",
+    "alvo": "ilha",
+    "intensidade": 5.0,
+    "descricao": "",
+    "valor": "cooperativa"
   }
 ]
