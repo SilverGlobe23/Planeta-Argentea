@@ -1,8 +1,8 @@
 {
   "planeta": "Argênia",
   "descricao": "Um planeta fictício vivo: os habitantes se desenvolvem sozinhos e o Capitão pode alterar o que quiser.",
-  "ano": -11200,
-  "ciclo": 2,
+  "ano": -10800,
+  "ciclo": 3,
   "semente": 230717,
   "contatos": [],
   "intervencoes_aplicadas": [
@@ -19,17 +19,67 @@
       "alvo": "montanha",
       "intensidade": 8.0,
       "descricao": "Dificuldade de caça"
+    },
+    {
+      "ciclo": 3,
+      "tipo": "governo",
+      "alvo": "planicie",
+      "intensidade": 6.0,
+      "descricao": "Kato começa com ideias de crenças e ser superior, desenvolvendo uma seita a qual foi escolhido como líder do povo, com o tempo começam a cultuá - lo."
+    },
+    {
+      "ciclo": 3,
+      "tipo": "enchente",
+      "alvo": "rio",
+      "intensidade": 7.0,
+      "descricao": ""
+    },
+    {
+      "ciclo": 3,
+      "tipo": "descoberta_recurso",
+      "alvo": "floresta",
+      "intensidade": 5.0,
+      "descricao": ""
+    },
+    {
+      "ciclo": 3,
+      "tipo": "sistema_economico",
+      "alvo": "ilha",
+      "intensidade": 5.0,
+      "descricao": ""
+    },
+    {
+      "ciclo": 3,
+      "tipo": "tecnologia",
+      "alvo": "costa",
+      "intensidade": 8.0,
+      "descricao": "Construções e descobertas que garantem recursos e água doce."
+    },
+    {
+      "ciclo": 3,
+      "tipo": "livre",
+      "alvo": "planicie",
+      "intensidade": 7.0,
+      "descricao": "Começaram a domesticar animais selvagens"
     }
   ],
   "ultimos_eventos": [
-    "Tela mandou guardar as reservas do Povo do Rio para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.",
-    "Seri, do Povo da Costa, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.",
-    "Kuku mandou guardar as reservas do Povo da Floresta para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.",
-    "Gurok enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.",
-    "Nuto mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.",
-    "Tata mandou guardar as reservas do Povo da Ilha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo."
+    "⚡ Intervenção do Capitão: Kato começa com ideias de crenças e ser superior, desenvolvendo uma seita a qual foi escolhido como líder do povo, com o tempo começam a cultuá - lo. — atingiu Povo da Planície. Os habitantes terão de se virar.",
+    "⚡ Intervenção do Capitão: enchente — atingiu Povo do Rio. Os habitantes terão de se virar.",
+    "⚡ Intervenção do Capitão: descoberta recurso — atingiu Povo da Floresta. Os habitantes terão de se virar.",
+    "⚡ Intervenção do Capitão: sistema economico — atingiu Povo da Ilha. Os habitantes terão de se virar.",
+    "⚡ Intervenção do Capitão: Construções e descobertas que garantem recursos e água doce. — atingiu Povo da Costa. Os habitantes terão de se virar.",
+    "⚡ Intervenção do Capitão: Começaram a domesticar animais selvagens — atingiu Povo da Planície. Os habitantes terão de se virar.",
+    "Ito enviou exploradores do Povo do Rio para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.",
+    "O Povo da Costa celebrou um grande ritual conduzido por Ono. A história comum do povo ficou mais forte.",
+    "O Povo da Floresta celebrou um grande ritual conduzido por Kuxi. A história comum do povo ficou mais forte.",
+    "Dutak mandou guardar as reservas do Povo da Montanha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.",
+    "Cheias atingiram o território do Povo da Montanha, destruindo abrigos e estoques.",
+    "Nura, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.",
+    "Cheias atingiram o território do Povo da Planície, destruindo abrigos e estoques.",
+    "O Povo da Ilha, liderado por Moro, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida."
   ],
-  "manchete": "A vida segue em Argênia, ano 11.200 a.C.",
+  "manchete": "⚡ Intervenção do Capitão: Começaram a domesticar animais selvagens — atingiu Povo da Planície",
   "grupos": [
     {
       "id": "rio",
@@ -39,19 +89,19 @@
       "x": 390,
       "y": 300,
       "cor": "#2e86ab",
-      "populacao": 146.54178086654534,
+      "populacao": 136.1306351047085,
       "capacidade_base": 900,
-      "comida": 46.25136715609652,
-      "estoque_comida": 41.99289155068497,
-      "saude": 67.35469339530354,
-      "felicidade": 62.64345709298591,
-      "coesao": 71.02830036041362,
-      "riqueza": 9.272339142916948,
-      "desigualdade": 20.39978356360245,
-      "conhecimento": 10.869339437129543,
+      "comida": 47.711373903378636,
+      "estoque_comida": 40.170735026529634,
+      "saude": 61.54602770830294,
+      "felicidade": 64.17926124864145,
+      "coesao": 71.86623086056511,
+      "riqueza": 10.014215372384736,
+      "desigualdade": 20.682568547031014,
+      "conhecimento": 14.934193344402145,
       "clima": {
-        "temperatura": 0.7381580527598997,
-        "chuva": -1.0048771587716765
+        "temperatura": 1.0958138680081286,
+        "chuva": 7.742754868294375
       },
       "tracos": {
         "cooperacao": 78,
@@ -76,22 +126,22 @@
       ],
       "personagens": [
         {
-          "nome": "Tela",
+          "nome": "Ito",
           "papel": "líder",
-          "traco": "orgulhoso",
+          "traco": "paciente",
           "idade": 37
         },
         {
-          "nome": "Ala",
-          "papel": "agricultor",
+          "nome": "Ato",
+          "papel": "artesão",
           "traco": "generoso",
           "idade": 34
         },
         {
-          "nome": "Nana",
-          "papel": "ferreiro",
-          "traco": "ambiciosa",
-          "idade": 45
+          "nome": "Nala",
+          "papel": "sábio",
+          "traco": "curioso",
+          "idade": 53
         }
       ],
       "estagio": "bando",
@@ -108,19 +158,19 @@
       "x": 205,
       "y": 375,
       "cor": "#f2b134",
-      "populacao": 117.77653949643059,
+      "populacao": 115.46726576150097,
       "capacidade_base": 750,
-      "comida": 48.14069282225694,
-      "estoque_comida": 32.6986566291669,
-      "saude": 65.32546473593155,
-      "felicidade": 65.26271407006861,
-      "coesao": 72.42120402093713,
-      "riqueza": 9.598831215337416,
-      "desigualdade": 18.12357518643279,
-      "conhecimento": 17.097618604736148,
+      "comida": 47.7981106496201,
+      "estoque_comida": 30.898184291571923,
+      "saude": 63.61862062350233,
+      "felicidade": 64.65276044434121,
+      "coesao": 77.95879403412587,
+      "riqueza": 10.488454828005603,
+      "desigualdade": 18.605524992922412,
+      "conhecimento": 41.75177044220622,
       "clima": {
-        "temperatura": 0.6234552324278089,
-        "chuva": -0.4665765655332227
+        "temperatura": 1.165480530897253,
+        "chuva": 0.2859528462260093
       },
       "tracos": {
         "cooperacao": 64,
@@ -145,22 +195,22 @@
       ],
       "personagens": [
         {
-          "nome": "Seri",
-          "papel": "líder",
-          "traco": "orgulhoso",
-          "idade": 24
-        },
-        {
-          "nome": "Kari",
-          "papel": "agricultor",
-          "traco": "cauteloso",
-          "idade": 32
-        },
-        {
           "nome": "Ono",
-          "papel": "sábio",
-          "traco": "cauteloso",
-          "idade": 51
+          "papel": "líder",
+          "traco": "paciente",
+          "idade": 52
+        },
+        {
+          "nome": "Sela",
+          "papel": "caçadora",
+          "traco": "impulsiva",
+          "idade": 55
+        },
+        {
+          "nome": "Mano",
+          "papel": "navegadora",
+          "traco": "impulsiva",
+          "idade": 24
         }
       ],
       "estagio": "bando",
@@ -177,19 +227,19 @@
       "x": 535,
       "y": 185,
       "cor": "#3a7d44",
-      "populacao": 107.56962230702267,
+      "populacao": 102.59162732974353,
       "capacidade_base": 700,
-      "comida": 48.19192884339012,
-      "estoque_comida": 52.75734329394957,
-      "saude": 64.68030340724759,
-      "felicidade": 59.37019080853882,
-      "coesao": 70.54503874093109,
-      "riqueza": 8.593102425381014,
-      "desigualdade": 21.40447930167024,
-      "conhecimento": 10.632664554203046,
+      "comida": 43.406271095041895,
+      "estoque_comida": 49.85891106771004,
+      "saude": 66.11413658031657,
+      "felicidade": 61.800193983704425,
+      "coesao": 72.2931602020063,
+      "riqueza": 21.55505784453221,
+      "desigualdade": 20.083310934476778,
+      "conhecimento": 13.2694870569031,
       "clima": {
-        "temperatura": 0.062337838921327236,
-        "chuva": 0.6124862257249728
+        "temperatura": 0.013046589334604647,
+        "chuva": 0.37997658113342864
       },
       "tracos": {
         "cooperacao": 70,
@@ -201,7 +251,8 @@
         "caça",
         "ervas medicinais",
         "madeira",
-        "frutas"
+        "frutas",
+        "um recurso valioso"
       ],
       "cultura": [
         "silêncio na mata",
@@ -214,22 +265,22 @@
       ],
       "personagens": [
         {
-          "nome": "Kuku",
+          "nome": "Kuxi",
           "papel": "líder",
+          "traco": "orgulhoso",
+          "idade": 48
+        },
+        {
+          "nome": "Ira",
+          "papel": "curandeira",
           "traco": "generoso",
-          "idade": 56
+          "idade": 25
         },
         {
-          "nome": "Tara",
-          "papel": "explorador",
-          "traco": "cauteloso",
-          "idade": 57
-        },
-        {
-          "nome": "Ina",
-          "papel": "sábio",
-          "traco": "teimosa",
-          "idade": 35
+          "nome": "Yaku",
+          "papel": "navegadora",
+          "traco": "ambiciosa",
+          "idade": 31
         }
       ],
       "estagio": "bando",
@@ -246,19 +297,19 @@
       "x": 725,
       "y": 255,
       "cor": "#8d6e63",
-      "populacao": 110.14429928729396,
+      "populacao": 111.54365225691745,
       "capacidade_base": 550,
-      "comida": 54.79609651632136,
-      "estoque_comida": 48.2156919826555,
-      "saude": 70.39379440445772,
-      "felicidade": 64.24348202650054,
-      "coesao": 67.58347591845498,
-      "riqueza": 7.474633637867527,
-      "desigualdade": 21.440086733633695,
-      "conhecimento": 18.931003639988514,
+      "comida": 50.23566131957305,
+      "estoque_comida": 55.02460731254876,
+      "saude": 65.88143850302413,
+      "felicidade": 64.0574952106767,
+      "coesao": 67.60893354635115,
+      "riqueza": 8.251547032466553,
+      "desigualdade": 23.687107318807776,
+      "conhecimento": 19.00413218236205,
       "clima": {
-        "temperatura": 0.2041285296370413,
-        "chuva": 0.3805698898893898
+        "temperatura": 0.33270140520391855,
+        "chuva": -0.02109545434502008
       },
       "tracos": {
         "cooperacao": 58,
@@ -282,22 +333,22 @@
       ],
       "personagens": [
         {
-          "nome": "Gurok",
+          "nome": "Dutak",
           "papel": "líder",
-          "traco": "generoso",
-          "idade": 25
+          "traco": "ambiciosa",
+          "idade": 55
         },
         {
-          "nome": "Tordan",
-          "papel": "caçadora",
-          "traco": "generoso",
-          "idade": 51
+          "nome": "Guron",
+          "papel": "curandeira",
+          "traco": "paciente",
+          "idade": 29
         },
         {
-          "nome": "Karon",
-          "papel": "guardiã",
-          "traco": "impulsiva",
-          "idade": 40
+          "nome": "Torrok",
+          "papel": "rastreador",
+          "traco": "justo",
+          "idade": 47
         }
       ],
       "estagio": "bando",
@@ -314,19 +365,19 @@
       "x": 465,
       "y": 465,
       "cor": "#c1666b",
-      "populacao": 142.62762235889883,
+      "populacao": 126.52206946883216,
       "capacidade_base": 850,
-      "comida": 44.61206766349396,
-      "estoque_comida": 43.784426988278895,
-      "saude": 66.18376334996253,
-      "felicidade": 64.1871152340868,
-      "coesao": 75.68073785351855,
-      "riqueza": 8.012115553053658,
-      "desigualdade": 19.945566559838344,
-      "conhecimento": 10.4839137445705,
+      "comida": 38.254098480908446,
+      "estoque_comida": 35.59795160850601,
+      "saude": 61.67575843423903,
+      "felicidade": 64.17290568846748,
+      "coesao": 75.85378976209407,
+      "riqueza": 9.006929007729743,
+      "desigualdade": 19.936141804037007,
+      "conhecimento": 13.570639339660541,
       "clima": {
-        "temperatura": 0.5734715304818567,
-        "chuva": -0.5618596449789554
+        "temperatura": 1.0726926973729978,
+        "chuva": -0.6878081186550561
       },
       "tracos": {
         "cooperacao": 55,
@@ -350,27 +401,27 @@
       ],
       "personagens": [
         {
-          "nome": "Nuto",
+          "nome": "Nura",
           "papel": "líder",
-          "traco": "curioso",
-          "idade": 24
+          "traco": "orgulhoso",
+          "idade": 29
         },
         {
           "nome": "Nura",
-          "papel": "comerciante",
-          "traco": "ousada",
-          "idade": 31
+          "papel": "caçadora",
+          "traco": "orgulhoso",
+          "idade": 54
         },
         {
-          "nome": "Tato",
-          "papel": "guardiã",
-          "traco": "generoso",
-          "idade": 42
+          "nome": "Nura",
+          "papel": "sábio",
+          "traco": "paciente",
+          "idade": 40
         }
       ],
       "estagio": "bando",
       "pais": null,
-      "governo": "chefia do bando",
+      "governo": "Monarquia Religiosa",
       "sistema_economico": "escambo",
       "extinto": false
     },
@@ -382,19 +433,19 @@
       "x": 825,
       "y": 495,
       "cor": "#7b5ea7",
-      "populacao": 82.65371073500216,
+      "populacao": 89.02057937276568,
       "capacidade_base": 450,
-      "comida": 49.91806464521312,
-      "estoque_comida": 45.43940338859556,
-      "saude": 68.65096836425563,
-      "felicidade": 64.12094817292406,
-      "coesao": 70.01361777728656,
-      "riqueza": 7.9892630731522205,
-      "desigualdade": 17.346321545956148,
-      "conhecimento": 20.080349730577428,
+      "comida": 55.47577231166504,
+      "estoque_comida": 45.55834646651182,
+      "saude": 70.80334641882985,
+      "felicidade": 64.52380650649697,
+      "coesao": 65.37398588803362,
+      "riqueza": 8.65403270306144,
+      "desigualdade": 17.24122814150272,
+      "conhecimento": 21.044339764430404,
       "clima": {
-        "temperatura": 0.5929438456379967,
-        "chuva": 1.0361071906182064
+        "temperatura": 0.7322676339627596,
+        "chuva": 2.1016058221493816
       },
       "tracos": {
         "cooperacao": 82,
@@ -418,28 +469,28 @@
       ],
       "personagens": [
         {
-          "nome": "Tata",
+          "nome": "Moro",
           "papel": "líder",
-          "traco": "impulsiva",
-          "idade": 24
+          "traco": "ousada",
+          "idade": 46
         },
         {
-          "nome": "Moma",
-          "papel": "comerciante",
-          "traco": "impulsiva",
-          "idade": 38
-        },
-        {
-          "nome": "Aki",
-          "papel": "sábio",
+          "nome": "Kena",
+          "papel": "artesão",
           "traco": "cauteloso",
-          "idade": 50
+          "idade": 46
+        },
+        {
+          "nome": "Tana",
+          "papel": "contadora de histórias",
+          "traco": "curioso",
+          "idade": 33
         }
       ],
       "estagio": "bando",
       "pais": null,
       "governo": "chefia do bando",
-      "sistema_economico": "escambo",
+      "sistema_economico": "cooperativa",
       "extinto": false
     }
   ]

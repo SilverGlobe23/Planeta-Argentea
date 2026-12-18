@@ -22,3 +22,19 @@
 - Gurok enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
 - Nuto mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
 - Tata mandou guardar as reservas do Povo da Ilha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+
+## 10.800 a.C. — Era da Pedra (ciclo 3)
+- ⚡ Intervenção do Capitão: Kato começa com ideias de crenças e ser superior, desenvolvendo uma seita a qual foi escolhido como líder do povo, com o tempo começam a cultuá - lo. — atingiu Povo da Planície. Os habitantes terão de se virar.
+- ⚡ Intervenção do Capitão: enchente — atingiu Povo do Rio. Os habitantes terão de se virar.
+- ⚡ Intervenção do Capitão: descoberta recurso — atingiu Povo da Floresta. Os habitantes terão de se virar.
+- ⚡ Intervenção do Capitão: sistema economico — atingiu Povo da Ilha. Os habitantes terão de se virar.
+- ⚡ Intervenção do Capitão: Construções e descobertas que garantem recursos e água doce. — atingiu Povo da Costa. Os habitantes terão de se virar.
+- ⚡ Intervenção do Capitão: Começaram a domesticar animais selvagens — atingiu Povo da Planície. Os habitantes terão de se virar.
+- Ito enviou exploradores do Povo do Rio para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- O Povo da Costa celebrou um grande ritual conduzido por Ono. A história comum do povo ficou mais forte.
+- O Povo da Floresta celebrou um grande ritual conduzido por Kuxi. A história comum do povo ficou mais forte.
+- Dutak mandou guardar as reservas do Povo da Montanha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Cheias atingiram o território do Povo da Montanha, destruindo abrigos e estoques.
+- Nura, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Cheias atingiram o território do Povo da Planície, destruindo abrigos e estoques.
+- O Povo da Ilha, liderado por Moro, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
