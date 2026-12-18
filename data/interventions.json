@@ -11,5 +11,11 @@
     "alvo": "rio",
     "intensidade": 7.0,
     "descricao": ""
+  },
+  {
+    "tipo": "descoberta_recurso",
+    "alvo": "floresta",
+    "intensidade": 5.0,
+    "descricao": ""
   }
 ]
