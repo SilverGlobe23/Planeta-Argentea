@@ -1,1 +1,9 @@
-[]
+[
+  {
+    "tipo": "governo",
+    "alvo": "planicie",
+    "intensidade": 6.0,
+    "descricao": "Kato começa com ideias de crenças e ser superior, desenvolvendo uma seita a qual foi escolhido como líder do povo, com o tempo começam a cultuá - lo.",
+    "valor": "Monarquia Religiosa"
+  }
+]
