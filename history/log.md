@@ -38,3 +38,13 @@
 - Nura, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
 - Cheias atingiram o território do Povo da Planície, destruindo abrigos e estoques.
 - O Povo da Ilha, liderado por Moro, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+
+## 10.400 a.C. — Era da Pedra (ciclo 4)
+- O Povo do Rio celebrou um grande ritual conduzido por Lumi. A história comum do povo ficou mais forte.
+- Tempos de fartura para o Povo do Rio: caça, pesca e coleta renderam como há gerações não se via.
+- Seta enviou exploradores do Povo da Costa para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- O Povo da Floresta, liderado por Yata, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Brarok mandou guardar as reservas do Povo da Montanha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Sami, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Cheias atingiram o território do Povo da Planície, destruindo abrigos e estoques.
+- Aki, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
