@@ -30,5 +30,11 @@
     "alvo": "costa",
     "intensidade": 8.0,
     "descricao": "Construções e descobertas que garantem recursos e água doce."
+  },
+  {
+    "tipo": "livre",
+    "alvo": "planicie",
+    "intensidade": 7.0,
+    "descricao": "Começaram a domesticar animais selvagens"
   }
 ]
