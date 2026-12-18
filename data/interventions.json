@@ -24,5 +24,11 @@
     "intensidade": 5.0,
     "descricao": "",
     "valor": "cooperativa"
+  },
+  {
+    "tipo": "tecnologia",
+    "alvo": "costa",
+    "intensidade": 8.0,
+    "descricao": "Construções e descobertas que garantem recursos e água doce."
   }
 ]
