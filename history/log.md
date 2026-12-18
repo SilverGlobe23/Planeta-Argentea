@@ -14,3 +14,11 @@
 - O Povo da Planície celebrou um grande ritual conduzido por Kato. A história comum do povo ficou mais forte.
 - Moki enviou exploradores do Povo da Ilha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
 - Uma seca castigou o Povo da Ilha. As reservas foram racionadas e os mais velhos lembraram tempos piores.
+
+## 11.200 a.C. — Era da Pedra (ciclo 2)
+- Tela mandou guardar as reservas do Povo do Rio para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Seri, do Povo da Costa, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Kuku mandou guardar as reservas do Povo da Floresta para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Gurok enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Nuto mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Tata mandou guardar as reservas do Povo da Ilha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
