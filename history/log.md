@@ -48,3 +48,12 @@
 - Sami, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
 - Cheias atingiram o território do Povo da Planície, destruindo abrigos e estoques.
 - Aki, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+
+## 10.000 a.C. — Era da Pedra (ciclo 5)
+- Luna mandou guardar as reservas do Povo do Rio para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- O Povo da Costa celebrou um grande ritual conduzido por Viri. A história comum do povo ficou mais forte.
+- Iku enviou exploradores do Povo da Floresta para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Dumir mandou guardar as reservas do Povo da Montanha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Um incêndio varreu parte do território do Povo da Montanha. Da cinza, aprenderam sobre o fogo e sobre recomeçar.
+- O Povo da Planície celebrou um grande ritual conduzido por Nura. A história comum do povo ficou mais forte.
+- Moki mandou guardar as reservas do Povo da Ilha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
