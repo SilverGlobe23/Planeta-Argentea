@@ -57,3 +57,13 @@
 - Um incêndio varreu parte do território do Povo da Montanha. Da cinza, aprenderam sobre o fogo e sobre recomeçar.
 - O Povo da Planície celebrou um grande ritual conduzido por Nura. A história comum do povo ficou mais forte.
 - Moki mandou guardar as reservas do Povo da Ilha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+
+## 9.600 a.C. — Era da Pedra (ciclo 6)
+- O Povo do Rio celebrou um grande ritual conduzido por Lumi. A história comum do povo ficou mais forte.
+- O Povo da Costa celebrou um grande ritual conduzido por Sela. A história comum do povo ficou mais forte.
+- 💡 O Povo da Costa desenvolveu arte rupestre. Ola (navegadora) virou nome lembrado nas histórias do povo.
+- Ira enviou exploradores do Povo da Floresta para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Dutak enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Takan mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- O Povo da Ilha celebrou um grande ritual conduzido por Keta. A história comum do povo ficou mais forte.
+- Um incêndio varreu parte do território do Povo da Ilha. Da cinza, aprenderam sobre o fogo e sobre recomeçar.
