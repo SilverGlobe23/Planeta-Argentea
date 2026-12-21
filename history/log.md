@@ -67,3 +67,12 @@
 - Takan mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
 - O Povo da Ilha celebrou um grande ritual conduzido por Keta. A história comum do povo ficou mais forte.
 - Um incêndio varreu parte do território do Povo da Ilha. Da cinza, aprenderam sobre o fogo e sobre recomeçar.
+
+## 9.200 a.C. — Era da Pedra (ciclo 7)
+- Tera mandou guardar as reservas do Povo do Rio para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Tempos de fartura para o Povo do Rio: caça, pesca e coleta renderam como há gerações não se via.
+- Mala enviou exploradores do Povo da Costa para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Kura mandou guardar as reservas do Povo da Floresta para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Tortak enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- O Povo da Planície celebrou um grande ritual conduzido por Sami. A história comum do povo ficou mais forte.
+- Moki, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.

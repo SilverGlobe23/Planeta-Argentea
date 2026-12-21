@@ -5,65 +5,64 @@
 
 ![Mapa de Argênia](assets/mapa.svg)
 
-## 📰 Jornal do planeta — 9.600 a.C. (Era da Pedra)
+## 📰 Jornal do planeta — 9.200 a.C. (Era da Pedra)
 
-**💡 O Povo da Costa desenvolveu arte rupestre**
+**A vida segue em Argênia, ano 9.200 a.C.**
 
-- O Povo do Rio celebrou um grande ritual conduzido por Lumi. A história comum do povo ficou mais forte.
-- O Povo da Costa celebrou um grande ritual conduzido por Sela. A história comum do povo ficou mais forte.
-- 💡 O Povo da Costa desenvolveu arte rupestre. Ola (navegadora) virou nome lembrado nas histórias do povo.
-- Ira enviou exploradores do Povo da Floresta para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
-- Dutak enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
-- Takan mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
-- O Povo da Ilha celebrou um grande ritual conduzido por Keta. A história comum do povo ficou mais forte.
-- Um incêndio varreu parte do território do Povo da Ilha. Da cinza, aprenderam sobre o fogo e sobre recomeçar.
+- Tera mandou guardar as reservas do Povo do Rio para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Tempos de fartura para o Povo do Rio: caça, pesca e coleta renderam como há gerações não se via.
+- Mala enviou exploradores do Povo da Costa para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Kura mandou guardar as reservas do Povo da Floresta para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Tortak enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- O Povo da Planície celebrou um grande ritual conduzido por Sami. A história comum do povo ficou mais forte.
+- Moki, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
 
 ## 🌍 Os povos
 
 | Povo | Território | População | Comida | Saúde | Felicidade | Tecnologias recentes | Estágio |
 |---|---|---:|---:|---:|---:|---|---|
-| **Povo do Rio** | margens do grande rio | 185 | 54 | 71 | 72 | linguagem, fogo controlado, ferramentas de pedra | bando |
-| **Povo da Costa** | litoral ocidental | 115 | 52 | 64 | 69 | fogo controlado, ferramentas de pedra, arte rupestre | bando |
-| **Povo da Floresta** | floresta profunda | 104 | 45 | 65 | 62 | linguagem, fogo controlado, ferramentas de pedra | bando |
-| **Povo da Montanha** | cordilheira oriental | 87 | 42 | 60 | 56 | linguagem, fogo controlado, ferramentas de pedra | bando |
-| **Povo da Planície** | planícies do sul | 95 | 43 | 64 | 63 | linguagem, fogo controlado, ferramentas de pedra | bando |
-| **Povo da Ilha** | ilha solitária do sudeste | 97 | 46 | 72 | 67 | linguagem, fogo controlado, ferramentas de pedra | bando |
+| **Povo do Rio** | margens do grande rio | 204 | 58 | 71 | 73 | linguagem, fogo controlado, ferramentas de pedra | bando |
+| **Povo da Costa** | litoral ocidental | 122 | 55 | 67 | 71 | fogo controlado, ferramentas de pedra, arte rupestre | bando |
+| **Povo da Floresta** | floresta profunda | 100 | 44 | 66 | 59 | linguagem, fogo controlado, ferramentas de pedra | bando |
+| **Povo da Montanha** | cordilheira oriental | 79 | 39 | 63 | 58 | linguagem, fogo controlado, ferramentas de pedra | bando |
+| **Povo da Planície** | planícies do sul | 96 | 50 | 65 | 65 | linguagem, fogo controlado, ferramentas de pedra | bando |
+| **Povo da Ilha** | ilha solitária do sudeste | 97 | 47 | 70 | 71 | linguagem, fogo controlado, ferramentas de pedra | bando |
 
 ### Povo do Rio
 - **Território:** margens do grande rio · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** água, peixes, terra fértil, argila
 - **Cultura:** partilha da pesca, respeito aos anciãos
-- **Pessoas em destaque:** **Lumi** (líder, paciente); **Luna** (curandeira, paciente); **Lura** (sábio, cauteloso)
+- **Pessoas em destaque:** **Tera** (líder, curioso); **Ara** (comerciante, curioso); **Ina** (contadora de histórias, cauteloso)
 
 ### Povo da Costa
 - **Território:** litoral ocidental · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** peixes, sal, conchas, madeira
 - **Cultura:** coragem no mar, hospitalidade com viajantes
-- **Pessoas em destaque:** **Sela** (líder, justo); **Kata** (caçadora, generoso); **Ola** (navegadora, teimosa)
+- **Pessoas em destaque:** **Mala** (líder, ambiciosa); **Kare** (comerciante, paciente); **Ola** (ferreiro, justo)
 
 ### Povo da Floresta
 - **Território:** floresta profunda · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** caça, ervas medicinais, madeira, frutas, um recurso valioso
 - **Cultura:** silêncio na mata, memória das plantas
-- **Pessoas em destaque:** **Ira** (líder, orgulhoso); **Kuta** (curandeira, impulsiva); **Taku** (rastreador, impulsiva)
+- **Pessoas em destaque:** **Kura** (líder, orgulhoso); **Kuna** (curandeira, justo); **Yata** (sábio, curioso)
 
 ### Povo da Montanha
 - **Território:** cordilheira oriental · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** pedra dura, minérios escondidos, cabras selvagens
 - **Cultura:** honra dos clãs, resistência ao frio
-- **Pessoas em destaque:** **Dutak** (líder, paciente); **Brarok** (comerciante, orgulhoso); **Gumir** (navegadora, impulsiva)
+- **Pessoas em destaque:** **Tortak** (líder, cauteloso); **Dumir** (comerciante, curioso); **Guron** (ferreiro, impulsiva)
 
 ### Povo da Planície
 - **Território:** planícies do sul · **Estágio:** bando · **Governo:** Monarquia Religiosa · **Economia:** escambo
 - **Recursos:** caça grande, pastagens, animais selvagens
 - **Cultura:** liberdade de movimento, provas de coragem
-- **Pessoas em destaque:** **Takan** (líder, paciente); **Tara** (agricultor, curioso); **Romi** (ferreiro, generoso)
+- **Pessoas em destaque:** **Sami** (líder, teimosa); **Sakan** (curandeira, justo); **Nukan** (sábio, generoso)
 
 ### Povo da Ilha
 - **Território:** ilha solitária do sudeste · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** cooperativa
 - **Recursos:** peixes, frutas, pedra vulcânica
 - **Cultura:** união da aldeia, histórias das estrelas
-- **Pessoas em destaque:** **Keta** (líder, teimosa); **Hiro** (artesão, curioso); **Hiki** (navegadora, paciente)
+- **Pessoas em destaque:** **Moki** (líder, generoso); **Kena** (explorador, paciente); **Moma** (navegadora, ousada)
 
 ## ⚡ Como intervir
 
