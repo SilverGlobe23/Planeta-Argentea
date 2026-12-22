@@ -76,3 +76,13 @@
 - Tortak enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
 - O Povo da Planície celebrou um grande ritual conduzido por Sami. A história comum do povo ficou mais forte.
 - Moki, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+
+## 8.800 a.C. — Era da Pedra (ciclo 8)
+- Tera enviou exploradores do Povo do Rio para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- 💡 O Povo do Rio desenvolveu arte rupestre. Tera (líder) virou nome lembrado nas histórias do povo.
+- O Povo da Costa, liderado por Vila, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Iku, do Povo da Floresta, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- 💡 O Povo da Floresta desenvolveu arco e flecha. Iku (líder) virou nome lembrado nas histórias do povo.
+- O Povo da Montanha, liderado por Kamir, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- O Povo da Planície celebrou um grande ritual conduzido por Kato. A história comum do povo ficou mais forte.
+- Moro enviou exploradores do Povo da Ilha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
