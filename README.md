@@ -5,65 +5,65 @@
 
 ![Mapa de Argênia](assets/mapa.svg)
 
-## 📰 Jornal do planeta — 8.800 a.C. (Era da Pedra)
+## 📰 Jornal do planeta — 8.400 a.C. (Era da Pedra)
 
-**💡 O Povo da Floresta desenvolveu arco e flecha**
+**💡 O Povo da Montanha desenvolveu arco e flecha**
 
-- Tera enviou exploradores do Povo do Rio para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
-- 💡 O Povo do Rio desenvolveu arte rupestre. Tera (líder) virou nome lembrado nas histórias do povo.
-- O Povo da Costa, liderado por Vila, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
-- Iku, do Povo da Floresta, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
-- 💡 O Povo da Floresta desenvolveu arco e flecha. Iku (líder) virou nome lembrado nas histórias do povo.
-- O Povo da Montanha, liderado por Kamir, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
-- O Povo da Planície celebrou um grande ritual conduzido por Kato. A história comum do povo ficou mais forte.
-- Moro enviou exploradores do Povo da Ilha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Luna enviou exploradores do Povo do Rio para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- 💡 O Povo do Rio desenvolveu arco e flecha. Teto (rastreador) virou nome lembrado nas histórias do povo.
+- Seta, do Povo da Costa, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- O Povo da Floresta celebrou um grande ritual conduzido por Tana. A história comum do povo ficou mais forte.
+- O Povo da Montanha, liderado por Gurok, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- 💡 O Povo da Montanha desenvolveu arco e flecha. Katak (explorador) virou nome lembrado nas histórias do povo.
+- O Povo da Planície celebrou um grande ritual conduzido por Nukan. A história comum do povo ficou mais forte.
+- O Povo da Ilha celebrou um grande ritual conduzido por Hima. A história comum do povo ficou mais forte.
 
 ## 🌍 Os povos
 
 | Povo | Território | População | Comida | Saúde | Felicidade | Tecnologias recentes | Estágio |
 |---|---|---:|---:|---:|---:|---|---|
-| **Povo do Rio** | margens do grande rio | 214 | 52 | 71 | 69 | fogo controlado, ferramentas de pedra, arte rupestre | bando |
-| **Povo da Costa** | litoral ocidental | 122 | 49 | 67 | 71 | fogo controlado, ferramentas de pedra, arte rupestre | bando |
-| **Povo da Floresta** | floresta profunda | 101 | 51 | 64 | 63 | fogo controlado, ferramentas de pedra, arco e flecha | bando |
-| **Povo da Montanha** | cordilheira oriental | 71 | 38 | 65 | 57 | linguagem, fogo controlado, ferramentas de pedra | bando |
-| **Povo da Planície** | planícies do sul | 95 | 47 | 68 | 68 | linguagem, fogo controlado, ferramentas de pedra | bando |
-| **Povo da Ilha** | ilha solitária do sudeste | 99 | 49 | 69 | 69 | linguagem, fogo controlado, ferramentas de pedra | bando |
+| **Povo do Rio** | margens do grande rio | 229 | 53 | 72 | 69 | ferramentas de pedra, arte rupestre, arco e flecha | bando |
+| **Povo da Costa** | litoral ocidental | 115 | 44 | 64 | 70 | fogo controlado, ferramentas de pedra, arte rupestre | bando |
+| **Povo da Floresta** | floresta profunda | 105 | 53 | 68 | 64 | fogo controlado, ferramentas de pedra, arco e flecha | bando |
+| **Povo da Montanha** | cordilheira oriental | 67 | 45 | 64 | 57 | fogo controlado, ferramentas de pedra, arco e flecha | bando |
+| **Povo da Planície** | planícies do sul | 95 | 48 | 67 | 70 | linguagem, fogo controlado, ferramentas de pedra | bando |
+| **Povo da Ilha** | ilha solitária do sudeste | 95 | 43 | 68 | 68 | linguagem, fogo controlado, ferramentas de pedra | bando |
 
 ### Povo do Rio
 - **Território:** margens do grande rio · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** água, peixes, terra fértil, argila
 - **Cultura:** partilha da pesca, respeito aos anciãos
-- **Pessoas em destaque:** **Tera** (líder, cauteloso); **Ara** (explorador, orgulhoso); **Tena** (guardiã, paciente)
+- **Pessoas em destaque:** **Luna** (líder, impulsiva); **Nato** (caçadora, orgulhoso); **Teto** (rastreador, curioso)
 
 ### Povo da Costa
 - **Território:** litoral ocidental · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** peixes, sal, conchas, madeira
 - **Cultura:** coragem no mar, hospitalidade com viajantes
-- **Pessoas em destaque:** **Vila** (líder, impulsiva); **Mari** (curandeira, teimosa); **Viri** (guardiã, curioso)
+- **Pessoas em destaque:** **Seta** (líder, cauteloso); **Kala** (caçadora, impulsiva); **Kare** (navegadora, cauteloso)
 
 ### Povo da Floresta
 - **Território:** floresta profunda · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** caça, ervas medicinais, madeira, frutas, um recurso valioso
 - **Cultura:** silêncio na mata, memória das plantas
-- **Pessoas em destaque:** **Iku** (líder, curioso); **Kuta** (comerciante, impulsiva); **Kuta** (contadora de histórias, ambiciosa)
+- **Pessoas em destaque:** **Tana** (líder, justo); **Kura** (artesão, cauteloso); **Ita** (contadora de histórias, justo)
 
 ### Povo da Montanha
 - **Território:** cordilheira oriental · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** pedra dura, minérios escondidos, cabras selvagens
 - **Cultura:** honra dos clãs, resistência ao frio
-- **Pessoas em destaque:** **Kamir** (líder, teimosa); **Dumir** (caçadora, ambiciosa); **Bramir** (ferreiro, justo)
+- **Pessoas em destaque:** **Gurok** (líder, orgulhoso); **Katak** (explorador, generoso); **Torron** (rastreador, orgulhoso)
 
 ### Povo da Planície
 - **Território:** planícies do sul · **Estágio:** bando · **Governo:** Monarquia Religiosa · **Economia:** escambo
 - **Recursos:** caça grande, pastagens, animais selvagens
 - **Cultura:** liberdade de movimento, provas de coragem
-- **Pessoas em destaque:** **Kato** (líder, paciente); **Kara** (curandeira, orgulhoso); **Romi** (ferreiro, paciente)
+- **Pessoas em destaque:** **Nukan** (líder, impulsiva); **Sato** (caçadora, paciente); **Takan** (ferreiro, impulsiva)
 
 ### Povo da Ilha
 - **Território:** ilha solitária do sudeste · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** cooperativa
 - **Recursos:** peixes, frutas, pedra vulcânica
 - **Cultura:** união da aldeia, histórias das estrelas
-- **Pessoas em destaque:** **Moro** (líder, curioso); **Mona** (curandeira, impulsiva); **Hita** (contadora de histórias, generoso)
+- **Pessoas em destaque:** **Hima** (líder, paciente); **Ata** (explorador, ambiciosa); **Aki** (rastreador, teimosa)
 
 ## ⚡ Como intervir
 
