@@ -96,3 +96,15 @@
 - 💡 O Povo da Montanha desenvolveu arco e flecha. Katak (explorador) virou nome lembrado nas histórias do povo.
 - O Povo da Planície celebrou um grande ritual conduzido por Nukan. A história comum do povo ficou mais forte.
 - O Povo da Ilha celebrou um grande ritual conduzido por Hima. A história comum do povo ficou mais forte.
+
+## 8.000 a.C. — Neolítico (ciclo 10)
+- Ira, do Povo do Rio, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Um incêndio varreu parte do território do Povo do Rio. Da cinza, aprenderam sobre o fogo e sobre recomeçar.
+- O Povo da Costa celebrou um grande ritual conduzido por Ola. A história comum do povo ficou mais forte.
+- Kuna, do Povo da Floresta, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Cheias atingiram o território do Povo da Floresta, destruindo abrigos e estoques.
+- O Povo da Montanha celebrou um grande ritual conduzido por Torrok. A história comum do povo ficou mais forte.
+- Romi, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- 💡 O Povo da Planície desenvolveu domesticação de animais. Romi (líder) virou nome lembrado nas histórias do povo.
+- Moro, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Uma doença se espalhou pelo Povo da Ilha. Os curandeiros fizeram o que puderam.
