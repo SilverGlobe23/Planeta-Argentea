@@ -108,3 +108,12 @@
 - 💡 O Povo da Planície desenvolveu domesticação de animais. Romi (líder) virou nome lembrado nas histórias do povo.
 - Moro, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
 - Uma doença se espalhou pelo Povo da Ilha. Os curandeiros fizeram o que puderam.
+
+## 7.800 a.C. — Neolítico (ciclo 11)
+- Luto mandou guardar as reservas do Povo do Rio para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- 💡 O Povo do Rio desenvolveu agricultura. Luto (líder) virou nome lembrado nas histórias do povo.
+- O Povo da Costa, liderado por Seno, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Mexi, do Povo da Floresta, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- O Povo da Montanha celebrou um grande ritual conduzido por Gudan. A história comum do povo ficou mais forte.
+- O Povo da Planície, liderado por Tato, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Tama enviou exploradores do Povo da Ilha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
