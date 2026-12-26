@@ -117,3 +117,15 @@
 - O Povo da Montanha celebrou um grande ritual conduzido por Gudan. A história comum do povo ficou mais forte.
 - O Povo da Planície, liderado por Tato, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
 - Tama enviou exploradores do Povo da Ilha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+
+## 7.600 a.C. — Neolítico (ciclo 12)
+- O Povo do Rio, liderado por Nara, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Invernos rigorosos testaram o Povo do Rio. Só os grupos mais unidos atravessaram bem.
+- Vila enviou exploradores do Povo da Costa para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Yaku, do Povo da Floresta, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- 💡 O Povo da Floresta desenvolveu agricultura. Yaku (líder) virou nome lembrado nas histórias do povo.
+- O Povo da Montanha, liderado por Karon, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Tara mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- 💡 O Povo da Planície desenvolveu agricultura. Tara (líder) virou nome lembrado nas histórias do povo.
+- Ana, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Uma doença se espalhou pelo Povo da Ilha. Os curandeiros fizeram o que puderam.
