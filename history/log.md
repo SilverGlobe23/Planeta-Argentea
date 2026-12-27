@@ -129,3 +129,15 @@
 - 💡 O Povo da Planície desenvolveu agricultura. Tara (líder) virou nome lembrado nas histórias do povo.
 - Ana, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
 - Uma doença se espalhou pelo Povo da Ilha. Os curandeiros fizeram o que puderam.
+
+## 7.400 a.C. — Neolítico (ciclo 13)
+- O Povo do Rio celebrou um grande ritual conduzido por Tela. A história comum do povo ficou mais forte.
+- O Povo da Costa celebrou um grande ritual conduzido por Vila. A história comum do povo ficou mais forte.
+- Invernos rigorosos testaram o Povo da Costa. Só os grupos mais unidos atravessaram bem.
+- 💡 O Povo da Costa desenvolveu domesticação de animais. Vila (líder) virou nome lembrado nas histórias do povo.
+- O Povo da Floresta celebrou um grande ritual conduzido por Meta. A história comum do povo ficou mais forte.
+- Bradan, do Povo da Montanha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Cheias atingiram o território do Povo da Montanha, destruindo abrigos e estoques.
+- Kato mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- O Povo da Ilha celebrou um grande ritual conduzido por Mota. A história comum do povo ficou mais forte.
+- 💡 O Povo da Ilha desenvolveu domesticação de animais. Mota (líder) virou nome lembrado nas histórias do povo.
