@@ -141,3 +141,12 @@
 - Kato mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
 - O Povo da Ilha celebrou um grande ritual conduzido por Mota. A história comum do povo ficou mais forte.
 - 💡 O Povo da Ilha desenvolveu domesticação de animais. Mota (líder) virou nome lembrado nas histórias do povo.
+
+## 7.200 a.C. — Neolítico (ciclo 14)
+- Ina enviou exploradores do Povo do Rio para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- 💡 O Povo do Rio desenvolveu domesticação de animais. Ina (líder) virou nome lembrado nas histórias do povo.
+- O Povo da Costa celebrou um grande ritual conduzido por Kare. A história comum do povo ficou mais forte.
+- O Povo da Floresta celebrou um grande ritual conduzido por Meta. A história comum do povo ficou mais forte.
+- Gumir, do Povo da Montanha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Tara enviou exploradores do Povo da Planície para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Ama, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
