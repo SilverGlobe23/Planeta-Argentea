@@ -150,3 +150,11 @@
 - Gumir, do Povo da Montanha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
 - Tara enviou exploradores do Povo da Planície para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
 - Ama, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+
+## 7.000 a.C. — Neolítico (ciclo 15)
+- Luna, do Povo do Rio, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- O Povo da Costa celebrou um grande ritual conduzido por Mari. A história comum do povo ficou mais forte.
+- Taxi mandou guardar as reservas do Povo da Floresta para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Bratak enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Tato, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- O Povo da Ilha, liderado por Moki, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
