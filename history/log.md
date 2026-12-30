@@ -158,3 +158,13 @@
 - Bratak enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
 - Tato, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
 - O Povo da Ilha, liderado por Moki, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+
+## 6.800 a.C. — Neolítico (ciclo 16)
+- Imi enviou exploradores do Povo do Rio para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Ota enviou exploradores do Povo da Costa para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- 💡 O Povo da Costa desenvolveu cerâmica. Ota (líder) virou nome lembrado nas histórias do povo.
+- O Povo da Floresta, liderado por Ina, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Brarok, do Povo da Montanha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- 💡 O Povo da Montanha desenvolveu arte rupestre. Brarok (líder) virou nome lembrado nas histórias do povo.
+- Sami mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Tama mandou guardar as reservas do Povo da Ilha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.

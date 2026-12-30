@@ -5,63 +5,65 @@
 
 ![Mapa de Argênia](assets/mapa.svg)
 
-## 📰 Jornal do planeta — 7.000 a.C. (Neolítico)
+## 📰 Jornal do planeta — 6.800 a.C. (Neolítico)
 
-**A vida segue em Argênia, ano 7.000 a.C.**
+**💡 O Povo da Montanha desenvolveu arte rupestre**
 
-- Luna, do Povo do Rio, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
-- O Povo da Costa celebrou um grande ritual conduzido por Mari. A história comum do povo ficou mais forte.
-- Taxi mandou guardar as reservas do Povo da Floresta para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
-- Bratak enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
-- Tato, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
-- O Povo da Ilha, liderado por Moki, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Imi enviou exploradores do Povo do Rio para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Ota enviou exploradores do Povo da Costa para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- 💡 O Povo da Costa desenvolveu cerâmica. Ota (líder) virou nome lembrado nas histórias do povo.
+- O Povo da Floresta, liderado por Ina, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Brarok, do Povo da Montanha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- 💡 O Povo da Montanha desenvolveu arte rupestre. Brarok (líder) virou nome lembrado nas histórias do povo.
+- Sami mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Tama mandou guardar as reservas do Povo da Ilha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
 
 ## 🌍 Os povos
 
 | Povo | Território | População | Comida | Saúde | Felicidade | Tecnologias recentes | Estágio |
 |---|---|---:|---:|---:|---:|---|---|
-| **Povo do Rio** | margens do grande rio | 327 | 78 | 76 | 75 | arco e flecha, agricultura, domesticação de animais | tribo |
-| **Povo da Costa** | litoral ocidental | 99 | 57 | 67 | 75 | ferramentas de pedra, arte rupestre, domesticação de animais | bando |
-| **Povo da Floresta** | floresta profunda | 145 | 65 | 74 | 74 | ferramentas de pedra, arco e flecha, agricultura | bando |
-| **Povo da Montanha** | cordilheira oriental | 63 | 52 | 67 | 62 | fogo controlado, ferramentas de pedra, arco e flecha | bando |
-| **Povo da Planície** | planícies do sul | 153 | 77 | 76 | 82 | ferramentas de pedra, domesticação de animais, agricultura | bando |
-| **Povo da Ilha** | ilha solitária do sudeste | 71 | 57 | 62 | 74 | fogo controlado, ferramentas de pedra, domesticação de animais | bando |
+| **Povo do Rio** | margens do grande rio | 383 | 82 | 78 | 79 | arco e flecha, agricultura, domesticação de animais | tribo |
+| **Povo da Costa** | litoral ocidental | 106 | 60 | 69 | 76 | arte rupestre, domesticação de animais, cerâmica | bando |
+| **Povo da Floresta** | floresta profunda | 160 | 64 | 74 | 77 | ferramentas de pedra, arco e flecha, agricultura | bando |
+| **Povo da Montanha** | cordilheira oriental | 65 | 54 | 67 | 66 | ferramentas de pedra, arco e flecha, arte rupestre | bando |
+| **Povo da Planície** | planícies do sul | 177 | 73 | 75 | 80 | ferramentas de pedra, domesticação de animais, agricultura | bando |
+| **Povo da Ilha** | ilha solitária do sudeste | 73 | 55 | 63 | 72 | fogo controlado, ferramentas de pedra, domesticação de animais | bando |
 
 ### Povo do Rio
 - **Território:** margens do grande rio · **Estágio:** tribo · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** água, peixes, terra fértil, argila
 - **Cultura:** partilha da pesca, respeito aos anciãos
-- **Pessoas em destaque:** **Luna** (líder, impulsiva); **Ira** (caçadora, curioso); **Ato** (contadora de histórias, generoso)
+- **Pessoas em destaque:** **Imi** (líder, orgulhoso); **Ila** (artesão, teimosa); **Lula** (guardiã, teimosa)
 
 ### Povo da Costa
 - **Território:** litoral ocidental · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** peixes, sal, conchas, madeira
 - **Cultura:** coragem no mar, hospitalidade com viajantes
-- **Pessoas em destaque:** **Mari** (líder, cauteloso); **Ota** (comerciante, curioso); **Kata** (rastreador, ambiciosa)
+- **Pessoas em destaque:** **Ota** (líder, curioso); **Vire** (curandeira, impulsiva); **Seri** (ferreiro, cauteloso)
 
 ### Povo da Floresta
 - **Território:** floresta profunda · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** caça, ervas medicinais, madeira, frutas, um recurso valioso
 - **Cultura:** silêncio na mata, memória das plantas
-- **Pessoas em destaque:** **Taxi** (líder, ambiciosa); **Taxi** (explorador, orgulhoso); **Kuta** (rastreador, ousada)
+- **Pessoas em destaque:** **Ina** (líder, cauteloso); **Yana** (curandeira, orgulhoso); **Mena** (ferreiro, paciente)
 
 ### Povo da Montanha
 - **Território:** cordilheira oriental · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** pedra dura, minérios escondidos, cabras selvagens
 - **Cultura:** honra dos clãs, resistência ao frio
-- **Pessoas em destaque:** **Bratak** (líder, ousada); **Guron** (agricultor, generoso); **Bramir** (rastreador, curioso)
+- **Pessoas em destaque:** **Brarok** (líder, curioso); **Bradan** (curandeira, teimosa); **Braron** (sábio, paciente)
 
 ### Povo da Planície
 - **Território:** planícies do sul · **Estágio:** bando · **Governo:** Monarquia Religiosa · **Economia:** escambo
 - **Recursos:** caça grande, pastagens, animais selvagens
 - **Cultura:** liberdade de movimento, provas de coragem
-- **Pessoas em destaque:** **Tato** (líder, impulsiva); **Romi** (comerciante, ambiciosa); **Kara** (contadora de histórias, orgulhoso)
+- **Pessoas em destaque:** **Sami** (líder, teimosa); **Sakan** (explorador, curioso); **Kakan** (ferreiro, orgulhoso)
 
 ### Povo da Ilha
 - **Território:** ilha solitária do sudeste · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** cooperativa
 - **Recursos:** peixes, frutas, pedra vulcânica
 - **Cultura:** união da aldeia, histórias das estrelas
-- **Pessoas em destaque:** **Moki** (líder, generoso); **Aro** (artesão, ambiciosa); **Keta** (navegadora, justo)
+- **Pessoas em destaque:** **Tama** (líder, cauteloso); **Hima** (comerciante, orgulhoso); **Aki** (rastreador, generoso)
 
 ## ⚡ Como intervir
 
