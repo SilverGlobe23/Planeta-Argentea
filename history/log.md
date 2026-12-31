@@ -168,3 +168,12 @@
 - 💡 O Povo da Montanha desenvolveu arte rupestre. Brarok (líder) virou nome lembrado nas histórias do povo.
 - Sami mandou guardar as reservas do Povo da Planície para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
 - Tama mandou guardar as reservas do Povo da Ilha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+
+## 6.600 a.C. — Neolítico (ciclo 17)
+- O Povo do Rio celebrou um grande ritual conduzido por Teto. A história comum do povo ficou mais forte.
+- Viri enviou exploradores do Povo da Costa para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Tata enviou exploradores do Povo da Floresta para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- 💡 O Povo da Floresta desenvolveu cerâmica. Yaxi (curandeira) virou nome lembrado nas histórias do povo.
+- Karok mandou guardar as reservas do Povo da Montanha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Kara, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Moki enviou exploradores do Povo da Ilha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
