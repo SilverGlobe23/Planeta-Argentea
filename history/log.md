@@ -177,3 +177,15 @@
 - Karok mandou guardar as reservas do Povo da Montanha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
 - Kara, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
 - Moki enviou exploradores do Povo da Ilha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+
+## 6.400 a.C. — Neolítico (ciclo 18)
+- Ato mandou guardar as reservas do Povo do Rio para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- 💡 O Povo do Rio desenvolveu cerâmica. Ato (líder) virou nome lembrado nas histórias do povo.
+- Mala mandou guardar as reservas do Povo da Costa para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Tana enviou exploradores do Povo da Floresta para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Uma seca castigou o Povo da Floresta. As reservas foram racionadas e os mais velhos lembraram tempos piores.
+- Guron enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- Tara, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Taro, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Uma doença se espalhou pelo Povo da Ilha. Os curandeiros fizeram o que puderam.
+- 💡 O Povo da Ilha desenvolveu arte rupestre. Hima (guardiã) virou nome lembrado nas histórias do povo.
