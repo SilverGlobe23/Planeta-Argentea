@@ -189,3 +189,14 @@
 - Taro, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
 - Uma doença se espalhou pelo Povo da Ilha. Os curandeiros fizeram o que puderam.
 - 💡 O Povo da Ilha desenvolveu arte rupestre. Hima (guardiã) virou nome lembrado nas histórias do povo.
+
+## 6.200 a.C. — Neolítico (ciclo 19)
+- Ala mandou guardar as reservas do Povo do Rio para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Uma seca castigou o Povo do Rio. As reservas foram racionadas e os mais velhos lembraram tempos piores.
+- Seta enviou exploradores do Povo da Costa para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- 💡 O Povo da Costa desenvolveu tecelagem. Mano (curandeira) virou nome lembrado nas histórias do povo.
+- Taku enviou exploradores do Povo da Floresta para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- O Povo da Montanha, liderado por Gumir, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Invernos rigorosos testaram o Povo da Montanha. Só os grupos mais unidos atravessaram bem.
+- Kara, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Keki mandou guardar as reservas do Povo da Ilha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.

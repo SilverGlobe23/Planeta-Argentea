@@ -5,67 +5,66 @@
 
 ![Mapa de Argênia](assets/mapa.svg)
 
-## 📰 Jornal do planeta — 6.400 a.C. (Neolítico)
+## 📰 Jornal do planeta — 6.200 a.C. (Neolítico)
 
-**💡 O Povo da Ilha desenvolveu arte rupestre**
+**💡 O Povo da Costa desenvolveu tecelagem**
 
-- Ato mandou guardar as reservas do Povo do Rio para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
-- 💡 O Povo do Rio desenvolveu cerâmica. Ato (líder) virou nome lembrado nas histórias do povo.
-- Mala mandou guardar as reservas do Povo da Costa para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
-- Tana enviou exploradores do Povo da Floresta para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
-- Uma seca castigou o Povo da Floresta. As reservas foram racionadas e os mais velhos lembraram tempos piores.
-- Guron enviou exploradores do Povo da Montanha para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
-- Tara, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
-- Taro, do Povo da Ilha, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
-- Uma doença se espalhou pelo Povo da Ilha. Os curandeiros fizeram o que puderam.
-- 💡 O Povo da Ilha desenvolveu arte rupestre. Hima (guardiã) virou nome lembrado nas histórias do povo.
+- Ala mandou guardar as reservas do Povo do Rio para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
+- Uma seca castigou o Povo do Rio. As reservas foram racionadas e os mais velhos lembraram tempos piores.
+- Seta enviou exploradores do Povo da Costa para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- 💡 O Povo da Costa desenvolveu tecelagem. Mano (curandeira) virou nome lembrado nas histórias do povo.
+- Taku enviou exploradores do Povo da Floresta para além do território conhecido. Voltaram com histórias, mapas mentais e perguntas novas.
+- O Povo da Montanha, liderado por Gumir, expandiu seu território de caça e coleta. Houve disputas nas fronteiras, mas também mais comida.
+- Invernos rigorosos testaram o Povo da Montanha. Só os grupos mais unidos atravessaram bem.
+- Kara, do Povo da Planície, ordenou a partilha das reservas. Ninguém passou fome sozinho, e a confiança no grupo cresceu.
+- Keki mandou guardar as reservas do Povo da Ilha para os tempos difíceis. Alguns chamaram de prudência; outros, de egoísmo.
 
 ## 🌍 Os povos
 
 | Povo | Território | População | Comida | Saúde | Felicidade | Tecnologias recentes | Estágio |
 |---|---|---:|---:|---:|---:|---|---|
-| **Povo do Rio** | margens do grande rio | 524 | 78 | 79 | 78 | agricultura, domesticação de animais, cerâmica | tribo |
-| **Povo da Costa** | litoral ocidental | 124 | 60 | 71 | 77 | arte rupestre, domesticação de animais, cerâmica | bando |
-| **Povo da Floresta** | floresta profunda | 194 | 63 | 72 | 78 | arco e flecha, agricultura, cerâmica | bando |
-| **Povo da Montanha** | cordilheira oriental | 71 | 56 | 68 | 69 | ferramentas de pedra, arco e flecha, arte rupestre | bando |
-| **Povo da Planície** | planícies do sul | 237 | 71 | 75 | 86 | ferramentas de pedra, domesticação de animais, agricultura | bando |
-| **Povo da Ilha** | ilha solitária do sudeste | 73 | 53 | 62 | 77 | ferramentas de pedra, domesticação de animais, arte rupestre | bando |
+| **Povo do Rio** | margens do grande rio | 613 | 78 | 80 | 78 | agricultura, domesticação de animais, cerâmica | tribo |
+| **Povo da Costa** | litoral ocidental | 131 | 57 | 70 | 78 | domesticação de animais, cerâmica, tecelagem | bando |
+| **Povo da Floresta** | floresta profunda | 215 | 64 | 74 | 79 | arco e flecha, agricultura, cerâmica | bando |
+| **Povo da Montanha** | cordilheira oriental | 70 | 49 | 64 | 67 | ferramentas de pedra, arco e flecha, arte rupestre | bando |
+| **Povo da Planície** | planícies do sul | 273 | 71 | 75 | 86 | ferramentas de pedra, domesticação de animais, agricultura | tribo |
+| **Povo da Ilha** | ilha solitária do sudeste | 77 | 58 | 68 | 75 | ferramentas de pedra, domesticação de animais, arte rupestre | bando |
 
 ### Povo do Rio
 - **Território:** margens do grande rio · **Estágio:** tribo · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** água, peixes, terra fértil, argila
 - **Cultura:** partilha da pesca, respeito aos anciãos
-- **Pessoas em destaque:** **Ato** (líder, ambiciosa); **Lula** (curandeira, teimosa); **Nala** (rastreador, impulsiva)
+- **Pessoas em destaque:** **Ala** (líder, orgulhoso); **Ila** (artesão, ousada); **Tela** (sábio, teimosa)
 
 ### Povo da Costa
 - **Território:** litoral ocidental · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** peixes, sal, conchas, madeira
 - **Cultura:** coragem no mar, hospitalidade com viajantes
-- **Pessoas em destaque:** **Mala** (líder, ambiciosa); **Seri** (explorador, cauteloso); **Ore** (ferreiro, generoso)
+- **Pessoas em destaque:** **Seta** (líder, justo); **Mano** (curandeira, teimosa); **Sela** (rastreador, justo)
 
 ### Povo da Floresta
 - **Território:** floresta profunda · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** caça, ervas medicinais, madeira, frutas, um recurso valioso
 - **Cultura:** silêncio na mata, memória das plantas
-- **Pessoas em destaque:** **Tana** (líder, orgulhoso); **Yara** (artesão, generoso); **Tana** (navegadora, justo)
+- **Pessoas em destaque:** **Taku** (líder, ousada); **Ira** (curandeira, generoso); **Mena** (contadora de histórias, cauteloso)
 
 ### Povo da Montanha
 - **Território:** cordilheira oriental · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** escambo
 - **Recursos:** pedra dura, minérios escondidos, cabras selvagens
 - **Cultura:** honra dos clãs, resistência ao frio
-- **Pessoas em destaque:** **Guron** (líder, generoso); **Tormir** (curandeira, orgulhoso); **Katak** (ferreiro, teimosa)
+- **Pessoas em destaque:** **Gumir** (líder, justo); **Tortak** (curandeira, generoso); **Karon** (contadora de histórias, teimosa)
 
 ### Povo da Planície
-- **Território:** planícies do sul · **Estágio:** bando · **Governo:** Monarquia Religiosa · **Economia:** escambo
+- **Território:** planícies do sul · **Estágio:** tribo · **Governo:** Monarquia Religiosa · **Economia:** escambo
 - **Recursos:** caça grande, pastagens, animais selvagens
 - **Cultura:** liberdade de movimento, provas de coragem
-- **Pessoas em destaque:** **Tara** (líder, paciente); **Tato** (curandeira, cauteloso); **Sara** (sábio, impulsiva)
+- **Pessoas em destaque:** **Kara** (líder, cauteloso); **Nukan** (artesão, curioso); **Tara** (contadora de histórias, generoso)
 
 ### Povo da Ilha
 - **Território:** ilha solitária do sudeste · **Estágio:** bando · **Governo:** chefia do bando · **Economia:** cooperativa
 - **Recursos:** peixes, frutas, pedra vulcânica
 - **Cultura:** união da aldeia, histórias das estrelas
-- **Pessoas em destaque:** **Taro** (líder, impulsiva); **Tana** (agricultor, ousada); **Hima** (guardiã, ousada)
+- **Pessoas em destaque:** **Keki** (líder, orgulhoso); **Moki** (agricultor, generoso); **Keki** (rastreador, cauteloso)
 
 ## ⚡ Como intervir
 
